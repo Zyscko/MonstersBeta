@@ -1,0 +1,5 @@
+[project]
+name = "monster-mode"
+packages = [
+    "pygame_wasm" 
+]
